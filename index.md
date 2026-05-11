@@ -36,5 +36,5 @@ If we ever change how the app handles information — for example, if a future v
 If you have any questions about this privacy policy or about the app, please contact:
 Mariyam Bangee Email: m.bangee@outlook.com
  
-This policy is published at https://mbcodes79.github.io/moneyjar-privacy/and is the version that applies to all users of Money Jar.
+This policy is published at https://mbcodes79.github.io/moneyjar-privacy/ and is the version that applies to all users of Money Jar.
 
